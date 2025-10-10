@@ -25,4 +25,9 @@ class BridgeObject
      * @var int Status of MAC entry.
     */
     public int $status;
+
+    /**
+     * @var string Optional storage of MAC vendor name.
+     */
+    public string $vendor;
 }
