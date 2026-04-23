@@ -1,6 +1,7 @@
 {
     "name": "ocolin/netonix",
     "description": "Basic SNMP lib for querying Netonix switch",
+    "homepage": "https://github.com/ocolin/netonix",
     "require": {
         "ocolin/easysnmp": "^2.1",
         "ocolin/easyenv": "^3.0",
